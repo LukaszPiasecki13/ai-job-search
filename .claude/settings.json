@@ -2,6 +2,8 @@
   "permissions": {
     "allow": [
       "Skill(job-application-assistant)",
+      "WebFetch",
+      "WebSearch",
       "Bash(python salary_lookup.py:*)",
       "Bash(python3 salary_lookup.py:*)",
       "Bash(python tools/rank_state.py:*)",

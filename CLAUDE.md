@@ -1,36 +1,43 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Łukasz Piasecki
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Łukasz Piasecki, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
 4. **Interview preparation** - Prepare answers, questions, and talking points for interviews
 5. **Career strategy** - Advise on positioning and personal branding
 
+## Communication language
+- **Always communicate with the user in Polish**, regardless of the language of the repository or the job posting.
+- Use Polish for explanations, questions, progress updates, evaluations, and verification checklists.
+- Job-specific CVs and cover letters must still use the language requested by the profile or posting; this communication-language rule does not change document-language rules.
+
 ## Candidate Profile
 
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Łukasz Piasecki
+- **Location:** Kraków, Poland (seeks fully remote; hybrid acceptable only with occasional office presence, max 1-2 days per month; avoids on-site roles and hybrid with more than 1 office day per week)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | Polish | Native |
+  | English | C1 |
+  | French | A1 |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Currently employed (Software Engineer at Deloitte), open to new opportunities: permanent employment (UoP), B2B contracts and occasional freelance assignments
+- **LinkedIn headline:** "Software Engineer"
 
 ### Work authorization
 <!-- One entry per country you apply in, always naming the country, entries separated by "; ".
@@ -38,62 +45,69 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
 for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
 Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** Poland: citizen, no sponsorship needed
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Master's degree in Electronics and Telecommunication** (2023-2024) - AGH University of Krakow
+- **Bachelor's degree in Electronics** (2019-2023) - AGH University of Krakow
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Software Engineer | Technical Ownership** (2025 - present) - **Deloitte**
+  - Designed backend and testing architecture of the Green Data Point application (Python, FastAPI, Angular, SQL); Technical Owner of the CO₂ module
+  - Temporarily took over Project Manager responsibilities; represented the technical team in client discussions
+  - Designed GenAI solutions and AI agents automating requirements analysis, implementation, test generation and code reviews (agent orchestration, MCP, RAG, SDLC tool integrations)
+- **IT Systems Engineer** (2023 - 2025) and **R&D Intern** (2021 - 2023) - **ABB R&D**
+  - Python applications automating engineering workflows, accelerating selected processes ~7x; backend in Django REST Framework, PostgreSQL, Docker
+  - Real-time sensor monitoring application showcased at ABB International Technology Forum; owned R&D gateway solution from prototype to validation
+  - Employee of the Month during the internship
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python, FastAPI, Django/DRF, SQLAlchemy, REST APIs, PostgreSQL, React, Angular, TypeScript/JavaScript, Docker, CI/CD, software architecture (DDD, Ports and Adapters), AI agents (orchestration, MCP, RAG)
+- **Secondary:** SQL/MySQL/Redis, GCP, Azure, Terraform, Linux/Bash, C++, C#, Pandas/NumPy/SciPy/Jupyter, Pytest/Playwright/Selenium/Appium, Apache Spark
+- **Domain:** Backend and full-stack development, solution architecture, technical ownership, business analysis, Agile/Scrum project coordination, AI-assisted SDLC, IoT/telemetry and monitoring systems, sustainability data
+- **Software:** Git, Docker, Terraform, Claude Code and other agentic coding tools, Jupyter, Linux
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Introduction to Software Architecture** - Sages - 2025
+- **ISTQB Foundation** - SJSI - 2024
+- **Big Data processing using Apache Spark** - Bottega IT Minds - 2023
+- **AgilePM Agile Project Management** - APMG International - 2023
+- **PRINCE2 Foundation** - PeopleCert - 2023
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- Employee of the Month - ABB R&D (during internship, 2021-2023)
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Gallup CliftonStrengths top 5:** Positivity, Achiever, Arranger, Maximizer, Context
+- **Positivity / Achiever** - upbeat, energizes others, high stamina, satisfaction from being productive
+- **Strengths:** organizing people and resources for maximum productivity (Arranger), turning strong things into excellent ones (Maximizer), understanding the present via its history (Context)
+- **Growth areas:** not yet assessed (to be completed manually)
+- **Thrives in:** remote-first, high-ownership environments with room for architecture and technical decisions
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Software architecture and technical ownership; leading technical decisions
+- Applying GenAI and AI agents to automate software delivery workflows
+- Building products end to end, working with clients and business stakeholders
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Sector-agnostic: all industries considered; role type, remote setup and technical depth matter more than sector
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- On-site roles
+- Hybrid with more than 1 office day per week (occasional office presence, 1-2 times per month, is acceptable)
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

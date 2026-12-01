@@ -16,33 +16,42 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+<!-- Only facts from the CV are filled in. Situation/Result details marked TODO must be completed by the candidate - never invent them. -->
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 1. Technical Owner of the CO₂ module, Green Data Point at Deloitte (technical leadership)
+**S:** Green Data Point application; the CO₂ module needed technical direction and a delivery process. *TODO: team size, timeline, why it needed a technical owner.*
+**T:** Lead technical and architectural decisions, development planning and code reviews.
+**A:** Defined component boundaries and design patterns, reviewed code, streamlined the team's operating model and Scrum ceremonies, aligned requirements and risks with the Product Owner and business team.
+**R:** *TODO: measurable outcome (delivery, quality, team velocity).*
+**Use for:** "Tell me about a time you led technically", "How do you make architectural decisions?", "How do you work with product owners?"
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. GenAI and AI agents automating the SDLC at Deloitte (innovation)
+**S:** *TODO: context and motivation for automating delivery workflows.*
+**T:** Design GenAI solutions and AI agents for requirements analysis, implementation, test generation and code reviews.
+**A:** Used agent orchestration, MCP, RAG and integrations with SDLC tools (Claude Code among agentic tooling).
+**R:** *TODO: measurable outcome (time saved, adoption).*
+**Use for:** "Tell me about an innovative solution", "How do you use AI in your work?", "Tell me about driving change"
+
+### 3. Automating engineering workflows at ABB R&D (impact)
+**S:** Engineering workflows at ABB R&D were manual and error-prone.
+**T:** Design Python applications to automate them.
+**A:** Built Python applications and backend services (Django REST Framework, PostgreSQL, Docker), including a real-time sensor monitoring application.
+**R:** Reduced manual errors and sped up selected processes by approximately 7x; the sensor application was showcased at the ABB International Technology Forum.
+**Use for:** "Greatest achievement", "Tell me about improving a process", "Results-oriented example"
+
+### 4. Water Monitoring System (architecture and product ownership)
+**S:** Commercial water infrastructure monitoring platform with telemetry and alarms. *TODO: scale, client, timeline.*
+**T:** Lead product and technical development and define architecture, APIs, data model and engineering standards.
+**A:** Designed telemetry and alarm processing (idempotency, deduplication, time-based partitioning, aggregation, delayed-data handling), multi-tenancy, RBAC, audit trails, ADRs, architecture and integration tests, CI.
+**R:** *TODO: production status, users, metrics.*
+**Use for:** "Complex technical problem", "Tell me about a design trade-off", "Working directly with a client"
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
 ## Common Tough Questions
 
 ### "Why did you leave [previous company]?"
-> [PREPARE YOUR ANSWER - be honest, forward-looking, no negativity about former employer]
+> *TODO: prepare once the real reason for leaving is clear (currently still employed at Deloitte).* Be honest, forward-looking, no negativity about the employer.
 
 ### "You don't have [specific skill/experience]."
 > [PREPARE YOUR ANSWER - acknowledge the gap, bridge to adjacent experience, show willingness to learn]

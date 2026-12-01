@@ -13,107 +13,125 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 ## Search Sites
 
 Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+- **pracuj.pl** - Poland's largest general job board
+- **justjoin.it** - IT job board (salary ranges, remote filter)
+- **nofluffjobs.com** - IT job board (salary ranges, remote filter)
+- **bulldogjob.pl** - IT job board
+- **linkedin.com/jobs** - LinkedIn job listings (filter: Poland, Remote; also Kraków); also covered by the community `linkedin-search` CLI once installed
+- **pl.indeed.com** - Indeed Poland
 
 Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+- Direct Google searches with `site:` filters for known target companies (none specified yet; open to any sector)
 
 ## Query Categories
 
-Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Queries are grouped by priority. Write **each category in every language from your Languages table** (Polish and English; French is A1 and not used for search). Remote work is the default: add `remote` / `zdalnie` to every query.
 
 Each priority has two kinds of block. **Plain terms** blocks are what the portal CLIs consume: one term per line, one CLI call per term, no `OR`, no `site:` prefix, and no location (the CLI's location flag, or the city in `--query` where that portal's SKILL.md says so, carries it). Quote a multi-word phrase only if the portal's `Query syntax:` line says quoting is honoured. **WebSearch-only** blocks are Google syntax (`site:`, quotes, `OR`) for the fallback path and are never passed to a CLI.
 
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
+**Organize by function, not job title.** The same underlying work carries different titles across companies and markets. Name each priority category after the function it covers and list several plausible job titles as query variants.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Backend / Full-stack Engineering (Python)
 
 These match your strongest and most desired career direction.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+Python Developer
+Backend Developer
+Backend Engineer
+Full-stack Developer
+Python FastAPI
+Programista Python
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:justjoin.it "Python" remote
+site:nofluffjobs.com "Backend" Python remote
+site:pracuj.pl "Programista Python" praca zdalna
+site:linkedin.com/jobs "Python Developer" Poland remote
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: AI Engineering / Agentic Software Delivery
 
-These match your domain expertise.
+These match your domain expertise in GenAI and AI agents.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+AI Engineer
+GenAI Engineer
+LLM Engineer
+AI Agent Developer
+inżynier AI
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:justjoin.it "AI Engineer" remote
+site:nofluffjobs.com "GenAI" OR "LLM" remote
+site:linkedin.com/jobs "AI Engineer" Poland remote
+site:pracuj.pl "AI Engineer" praca zdalna
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: Tech Lead / Architect / Technical PM
 
-Adjacent roles you could pivot into.
+Leadership and architecture roles building on your technical ownership at Deloitte.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+Tech Lead
+Technical Lead Python
+Solution Architect
+Software Architect
+Technical Project Manager
+Technical Product Owner
+Architekt oprogramowania
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:justjoin.it "Tech Lead" OR "Architect" Python remote
+site:nofluffjobs.com "Solution Architect" remote
+site:linkedin.com/jobs "Technical Project Manager" Poland remote
+site:pracuj.pl "Tech Lead" OR "Architekt" praca zdalna
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: Broader Software Engineering / Contract
 
-Wider net for general technical roles.
+Wider net, including B2B and occasional freelance contracts.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+Software Engineer
+Senior Software Engineer
+Python contractor
+Freelance Python developer
+Business Analyst IT
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "Software Engineer" Poland remote B2B
+site:justjoin.it "Software Engineer" remote B2B
+site:nofluffjobs.com "Python" remote B2B
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+Remote work is required. When evaluating results, apply:
+- Fully remote (Poland, or EU/worldwide remote that allows employment or B2B from Poland): ideal
+- Hybrid in Kraków with occasional office presence (up to 1-2 times per month): acceptable
+- Hybrid in Kraków with 1 office day per week: borderline, flag for the user
+- Hybrid with more than 1 office day per week, or on-site: too far (deal-breaker)
 
 ## Language Filter
 

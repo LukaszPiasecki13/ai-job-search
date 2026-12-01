@@ -66,9 +66,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Python (FastAPI, Django/DRF), REST API design, PostgreSQL, React/Angular/TypeScript, Docker, CI/CD, software architecture (DDD, Ports and Adapters), AI agents (orchestration, MCP, RAG), testing automation
+**Moderate match areas:** GCP, Azure, Terraform, Redis/MySQL, C++/C#, data stack (Pandas, NumPy, Spark), Linux/Bash
+**Weak match areas:** Java/Spring, Go, Rust, Kubernetes at scale, deep ML/model training, mobile native development (verify against posting; nothing in the CV evidences them)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -80,9 +80,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Backend/full-stack engineering, technical ownership and solution architecture, GenAI/agent automation of SDLC, IoT/telemetry monitoring
+**Moderate:** Technical project management, business analysis and product ownership, QA/test automation, data processing
+**Entry-level:** Formal people management (line manager), pure ML research, large-scale distributed systems/SRE
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -97,8 +97,10 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
+- Fully remote (Poland-based or EU-remote with employment/B2B possible from Poland): PASS
+- Hybrid with occasional office (up to 1-2 times per month, Kraków): PASS
+- Hybrid with more than 1 office day per week: FAIL (deal-breaker)
+- On-site: FAIL (deal-breaker)
 - Requires relocation: FAIL (deal-breaker)
 - Frequent international travel: FLAG (discuss with user)
 
@@ -113,19 +115,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Move toward Tech Lead / Solution Architect roles while keeping hands-on engineering
+- Build deep expertise in AI engineering and agentic software delivery
+- Fully remote work, UoP or B2B, with ownership and technical influence
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: architecture and design decisions, building products end to end, automating workflows with AI agents, technical ownership, working with clients and stakeholders
+- Tasks that drain: *[to be confirmed with the user]* purely maintenance work, heavy micromanagement, mandatory office presence
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Currently employed, so no urgency; can be selective. Open to UoP, B2B and occasional freelance assignments. Salary expectations not provided.
+- **Flexibility**: Needs remote work (hybrid only with 1-2 office visits per month at most). Kraków-based.
+- **Professional development**: AI engineering, software architecture, technical leadership
 
 ### 6. Salary Benchmark (Optional)
 

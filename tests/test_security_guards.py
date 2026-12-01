@@ -132,6 +132,11 @@ class CleanTreeTests(GuardRepoFixture):
 
 
 class PermissionGuardTests(GuardRepoFixture):
+    def test_web_fetch_and_search_are_explicitly_allowlisted(self):
+        self.write_settings(["WebFetch", "WebSearch"])
+        result = run_guards(self.root)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
     def test_wildcard_bash_permission_fails(self):
         self.write_settings(sorted(security_guards.ALLOWED_PERMISSIONS) + ["Bash(*)"])
         result = run_guards(self.root)

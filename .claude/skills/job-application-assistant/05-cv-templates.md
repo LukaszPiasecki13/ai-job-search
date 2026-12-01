@@ -66,7 +66,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Łukasz Piasecki - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -76,13 +76,13 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Łukasz}{Piasecki}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\address{Kraków, Poland}{}{}
+\phone[mobile]{+48 736734593}
+\email{lukasz.piasecki.dev@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/lukasz-piasecki-894768208}{LinkedIn}, \href{https://github.com/LukaszPiasecki13}{GitHub}}
 
 \begin{document}
 \makecvtitle
@@ -144,11 +144,14 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Backend / Full-stack Engineer roles:**
+> Software Engineer with 5+ years of experience designing, building and delivering backend and full-stack systems in Python, FastAPI, React and Angular. Combines hands-on development with technical ownership, solution design and business analysis. Delivers tested, CI/CD-deployed systems and applies GenAI and AI agents (using Claude Code) to automate software delivery workflows.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Tech Lead / Solution Architect / Technical PM roles:**
+> Software Engineer and Technical Owner with 5+ years of experience, leading technical and architectural decisions, code reviews and planning for a product module at Deloitte, and temporarily acting as Project Manager in client discussions. Designs modular, tested architectures (DDD, Ports and Adapters) and bridges business requirements and implementation.
+
+**For AI Engineer / Agentic roles:**
+> Software Engineer who designs GenAI solutions and AI agents (agent orchestration, MCP, RAG, SDLC tool integrations, Claude Code) to automate requirements analysis, implementation, test generation and code reviews, backed by 5+ years of backend and full-stack delivery in Python.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 
