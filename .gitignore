@@ -121,3 +121,6 @@ company_research/*.json
 
 # Brainstorm mockups (superpowers visual companion) - never ship
 .superpowers/
+
+# Gig scout history (/gigs)
+**/job_scraper/seen_gigs.json
